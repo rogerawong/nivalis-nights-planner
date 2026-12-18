@@ -2,6 +2,8 @@
 
 What changed in each release, newest first. A release may add up to four indented bullets under its line; the app's What's new window shows them. A release whose line reads ` · silent` after its date is published as any other, but the What's new window doesn't show it.
 
+- **Release 35** · 17 Dec 2026: Up to date for Update 13: drinks and liquids no longer take an appliance, and an imported save keeps every ingredient swap the game keeps.
+  - Herbs Farming Module B now needs Farming level 10, and Hydro Farming Module B level 12.
 - **Release 34** · 10 Dec 2026: Up to date for Update 12: saves from the current game import without a warning.
 - **Release 33** · 6 Dec 2026: Added sorting to table headings.
 - **Release 32** · 3 Dec 2026: Up to date for Update 11: your saves import as before.
